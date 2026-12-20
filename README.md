@@ -12,13 +12,13 @@ Software Quality Assurance project: test strategy, manual tests, E2E and API aut
 | **Commit**         | `aeb6862820`                                                               |
 | **Technology**     | ASP.NET Core (C#), Razor views                                             |
 | **Database**       | `PostgreSQL`                                                               |
-| **Storefront URL** | `<https://localhost:80>`                                                   |
-| **Admin URL**      | `<storefront URL>/admin`                                                   |
+| **Storefront URL** | `https://localhost:80`                                                     |
+| **Admin URL**      | `https://localhost:80/admin`                                               |
 | **Test data**      | Default demo data (installed during setup)                                 |
-| **Admin account**  | `<anel@QAstore.com>`                                                       |
-| **Admin password** | `<qualityassurance>`                                                       |
+| **Admin account**  | `anel@QAstore.com`                                                         |
+| **Admin password** | `qualityassurance`                                                         |
 
-| **OS** | `<Windows 11>` |
+| **OS** | `Windows 11` |
 | **Browsers** | Chromium `<version>`, Firefox `<version>` |
 
 ## 2. Repository structure

@@ -11,7 +11,7 @@
 
 | Step | Action                                                                        | Expected result                                                           |
 | ---- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| 1    | Open `<BASE_URL>` and click **Register**                                      | Registration form opens with fields for name, email, and password         |
+| 1    | Open `https://localhost:80` and click **Register**                            | Registration form opens with fields for name, email, and password         |
 | 2    | Fill in first name, last name, a unique email, password, and confirm password | No validation errors are shown                                            |
 | 3    | Click **Register**                                                            | Page shows "Your registration completed"                                  |
 | 4    | Click **Continue**                                                            | Home page opens, header shows the new user's email and a **Log out** link |
@@ -47,12 +47,12 @@
 
 **Type:** Positive | **Priority:** High
 
-| Step | Action                                   | Expected result                               |
-| ---- | ---------------------------------------- | --------------------------------------------- |
-| 1    | Open `<BASE_URL>` and click **Log in**   | Login form opens                              |
-| 2    | Enter the email and password from TC-001 | Fields accept the input                       |
-| 3    | Click **Log in**                         | Home page opens                               |
-| 4    | Check the header                         | User's email and **Log out** link are visible |
+| Step | Action                                           | Expected result                               |
+| ---- | ------------------------------------------------ | --------------------------------------------- |
+| 1    | Open `https://localhost:80` and click **Log in** | Login form opens                              |
+| 2    | Enter the email and password from TC-001         | Fields accept the input                       |
+| 3    | Click **Log in**                                 | Home page opens                               |
+| 4    | Check the header                                 | User's email and **Log out** link are visible |
 
 | Result | Date           | Bug ID |
 | ------ | -------------- | ------ |

@@ -18,9 +18,9 @@
 
 **Test data:** keyword `laptop`
 
-| Result        | Date           | Bug ID             |
-| ------------- | -------------- | ------------------ |
-| `<Pass/Fail>` | `<YYYY-MM-DD>` | `<BUG-00X or N/A>` |
+| Result | Date           | Bug ID |
+| ------ | -------------- | ------ |
+| `Pass` | `<2026-12-20>` | `N/A`  |
 
 ---
 
@@ -35,9 +35,9 @@
 | 3    | Compare the prices from top to bottom                     | Prices are in ascending order                                                 |
 | 4    | Select **Price: High to Low**                             | Products are listed with the most expensive first, prices in descending order |
 
-| Result        | Date           | Bug ID             |
-| ------------- | -------------- | ------------------ |
-| `<Pass/Fail>` | `<YYYY-MM-DD>` | `<BUG-00X or N/A>` |
+| Result | Date          | Bug ID |
+| ------ | ------------- | ------ |
+| `Pass` | `2026-12-20>` | `N/A`  |
 
 ---
 
@@ -54,9 +54,9 @@
 
 **Test data:** any product from **Books** (simple product, no required options)
 
-| Result        | Date           | Bug ID             |
-| ------------- | -------------- | ------------------ |
-| `<Pass/Fail>` | `<YYYY-MM-DD>` | `<BUG-00X or N/A>` |
+| Result | Date         | Bug ID |
+| ------ | ------------ | ------ |
+| `Pass` | `2026-12-20` | `N/A`  |
 
 ---
 
@@ -65,16 +65,16 @@
 **Type:** Positive | **Priority:** High
 **Precondition:** the cart contains one product from TC-007 (quantity 1).
 
-| Step | Action                                                                          | Expected result                                                         |
-| ---- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| 1    | Open the **Shopping cart** page                                                 | The product is listed with quantity 1                                   |
-| 2    | Change the quantity to `3` and click **Update shopping cart**                   | Quantity shows 3 and the subtotal equals 3 x the unit price             |
-| 3    | Tick the **Remove** checkbox for the product and click **Update shopping cart** | The product is removed                                                  |
-| 4    | Check the page and the header                                                   | The page says the shopping cart is empty and the header counter shows 0 |
+| Step | Action                                       | Expected result                                                         |
+| ---- | -------------------------------------------- | ----------------------------------------------------------------------- |
+| 1    | Open the **Shopping cart** page              | The product is listed with quantity 1                                   |
+| 2    | Change the quantity to `3`                   | Quantity shows 3 and the subtotal equals 3 x the unit price             |
+| 3    | Tick the **Remove** checkbox for the product | The product is removed                                                  |
+| 4    | Check the page and the header                | The page says the shopping cart is empty and the header counter shows 0 |
 
-| Result        | Date           | Bug ID             |
-| ------------- | -------------- | ------------------ |
-| `<Pass/Fail>` | `<YYYY-MM-DD>` | `<BUG-00X or N/A>` |
+| Result | Date         | Bug ID |
+| ------ | ------------ | ------ |
+| `Pass` | `2026-12-20` | `N/A`  |
 
 ---
 
@@ -85,12 +85,12 @@
 
 | Step | Action                                                                 | Expected result                                                          |
 | ---- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| 1    | Open the **Shopping cart** page                                        | Cart is listed, a **Discount code** box is visible                       |
+| 1    | Open the **Shopping cart** page with an item in it                     | Cart is listed, a **Discount code** box is visible                       |
 | 2    | Enter `INVALID123` in the discount code box and click **Apply coupon** | An error message says the coupon code could not be found or is not valid |
 | 3    | Check the totals                                                       | Total is unchanged, no discount is applied                               |
 
 **Test data:** code `INVALID123`
 
-| Result        | Date           | Bug ID             |
-| ------------- | -------------- | ------------------ |
-| `<Pass/Fail>` | `<YYYY-MM-DD>` | `<BUG-00X or N/A>` |
+| Result | Date         | Bug ID |
+| ------ | ------------ | ------ |
+| `Pass` | `2026-12-20` | `N/A`  |

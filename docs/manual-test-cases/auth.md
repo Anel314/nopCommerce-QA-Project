@@ -41,6 +41,8 @@
 | ------ | ------------ | ------ |
 | `Pass` | `2026-12-20` | `N/A`  |
 
+Related defect: BUG-001 (found during exploratory testing)
+
 ---
 
 ## TC-003: Log in with valid credentials

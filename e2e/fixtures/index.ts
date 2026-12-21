@@ -1,0 +1,28 @@
+import { test as base } from "@playwright/test";
+import { HomePage } from "../pages/HomePage";
+import { LoginPage } from "../pages/LoginPage";
+
+type Fixtures = {
+  homePage: HomePage;
+  loginPage: LoginPage;
+};
+
+export const test = base.extend<Fixtures>({
+  homePage: async ({ page }, use) => {
+    await use(new HomePage(page));
+  },
+  loginPage: async ({ page }, use) => {
+    await use(new LoginPage(page));
+  },
+});
+
+export { expect } from "@playwright/test";
+
+export function env(name: string): string {
+  const value = process.env[name];
+  if (!value)
+    throw new Error(
+      `Missing environment variable ${name}. Check your .env file.`,
+    );
+  return value;
+}

@@ -11,9 +11,9 @@ Software Quality Assurance project: test strategy, manual tests, E2E and API aut
 | **Version**        | 5.00.1 + 25 commits (`release-5.00.1-25-gaeb6862820`)                      |
 | **Commit**         | `aeb6862820`                                                               |
 | **Technology**     | ASP.NET Core (C#), Razor views                                             |
-| **Database**       | `PostgreSQL`                                                               |
-| **Storefront URL** | `https://localhost:80`                                                     |
-| **Admin URL**      | `https://localhost:80/admin`                                               |
+| **Database**       | `Database: PostgreSQL (Docker container)`                                  |
+| **Storefront URL** | `http://localhost`                                                         |
+| **Admin URL**      | `http://localhost/admin`                                                   |
 | **Test data**      | Default demo data (installed during setup)                                 |
 | **Admin account**  | `anel@QAstore.com`                                                         |
 | **Admin password** | `qualityassurance`                                                         |
